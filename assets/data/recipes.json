@@ -1,0 +1,781 @@
+{
+  "banh-beo": {
+    "name_vi": "Bánh bèo",
+    "variant": "Bánh bèo chén nhân tôm thịt",
+    "servings": 4,
+    "ingredients": [
+      "200 g bột gạo",
+      "100 g tôm",
+      "100 g thịt heo nạc",
+      "2 củ hành tím",
+      "3 nhánh hành lá",
+      "2 tép tỏi",
+      "1 trái ớt",
+      "3 muỗng canh dầu điều",
+      "2 muỗng canh dầu ăn",
+      "4 muỗng canh nước mắm",
+      "Nước, đường, muối và hạt nêm"
+    ],
+    "steps": [
+      "Hoà bột gạo với nước, thêm chút muối rồi để bột nghỉ.",
+      "Băm tôm và thịt, phi thơm hành tím rồi xào nhân với dầu điều và gia vị đến khi chín.",
+      "Làm nóng chén nhỏ trong xửng, rót lớp bột mỏng vào mỗi chén và hấp tới khi bánh đông.",
+      "Rải nhân và hành lá lên bánh. Pha nước mắm chấm với nước, đường, tỏi và ớt."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-beo-chen-nhan-tom-thit-thom-ngon-don-gian-05599"
+  },
+  "banh-bot-loc": {
+    "name_vi": "Bánh bột lọc",
+    "variant": "Nhân tôm thịt",
+    "servings": 4,
+    "ingredients": [
+      "370 g bột năng",
+      "50 g bột sắn dây",
+      "270 ml nước sôi",
+      "200 g tôm bóc vỏ",
+      "200 g ba chỉ",
+      "100 g hành lá",
+      "2 muỗng canh dầu ăn",
+      "Muối, đường, tiêu, nước mắm, chanh và ớt"
+    ],
+    "steps": [
+      "Thái thịt nhỏ, ướp cùng tôm rồi rim cho nhân chín và ráo.",
+      "Hoà một phần bột năng và bột sắn với nước sôi, thêm phần bột còn lại rồi nhào khi đã bớt nóng.",
+      "Cán bột thành miếng nhỏ, cho nhân vào và miết kín mép. Luộc cho vỏ chuyển trong rồi vớt ráo.",
+      "Đảo bánh với hành lá phi dầu và dùng cùng nước mắm pha chua ngọt."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-bot-loc-ngon-00526"
+  },
+  "banh-can": {
+    "name_vi": "Bánh căn",
+    "variant": "Bánh căn Đà Lạt",
+    "servings": 4,
+    "ingredients": [
+      "1 kg gạo",
+      "1 bát cơm khô",
+      "20 quả trứng cút",
+      "500 g thịt nạc dăm",
+      "1 củ sắn",
+      "Hành tây, hành tím, hành lá và tỏi",
+      "Mắm nêm, nước mắm, đường, hạt nêm, tiêu, ớt, dầu ăn và nước"
+    ],
+    "steps": [
+      "Ngâm gạo, xay với cơm và nước đến khi có hỗn hợp bột mịn để rót khuôn.",
+      "Trộn thịt xay với củ sắn thái nhỏ, hành và gia vị. Vo viên rồi hấp chín để làm xíu mại.",
+      "Phi hành tỏi, đun mắm nêm với nước và nêm đường, ớt. Phi hành lá riêng để làm mỡ hành.",
+      "Rót bột vào khuôn nóng. Khi mặt bánh se, thêm trứng cút và đậy cho chín. Dọn với xíu mại, mỡ hành và nước chấm."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-can-thom-ngon-chuan-vi-da-lat-01654"
+  },
+  "banh-canh": {
+    "name_vi": "Bánh canh",
+    "variant": "Bánh canh bột xắt thịt vịt",
+    "servings": 4,
+    "ingredients": [
+      "500 g đùi vịt",
+      "300 g bột gạo",
+      "50 g bột năng",
+      "100 ml nước cốt dừa",
+      "1 củ cà rốt",
+      "Gừng, hành tím và hành lá",
+      "Nước, dầu điều, nước mắm, đường và hạt nêm"
+    ],
+    "steps": [
+      "Sơ chế vịt với gừng, chặt miếng và ướp với hành cùng gia vị. Thái cà rốt vừa ăn.",
+      "Nhào bột gạo và bột năng với nước nóng, cán mỏng rồi xắt sợi.",
+      "Nấu vịt với nước, cà rốt và nước cốt dừa đến khi thịt mềm. Nêm lại phần nước lèo.",
+      "Thả sợi bột vào nồi và nấu đến khi chín. Thêm hành lá và chút dầu điều khi dọn."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/huong-dan-cach-nau-banh-canh-bot-xat-thit-vit-ngon-tai-nha-01377"
+  },
+  "banh-chung": {
+    "name_vi": "Bánh chưng",
+    "variant": "Bánh chưng ngày Tết",
+    "servings": 5,
+    "ingredients": [
+      "650 g gạo nếp",
+      "400 g đậu xanh cà vỏ",
+      "300 g thịt ba chỉ",
+      "Lá dong",
+      "Dây lạt",
+      "Muối, tiêu và nước"
+    ],
+    "steps": [
+      "Ngâm nếp và đậu xanh riêng, để ráo rồi trộn chút muối. Thái ba chỉ và ướp với muối, tiêu.",
+      "Xếp lá dong trong khuôn. Cho lần lượt nếp, đậu, thịt, đậu và nếp rồi gấp lá, buộc lạt.",
+      "Xếp bánh vào nồi, đổ nước ngập và luộc cho nếp chín dẻo. Bổ sung nước nóng khi mực nước hạ.",
+      "Vớt bánh, để ráo rồi ép nhẹ cho bánh vuông chắc. Công thức cho khoảng 5 bánh."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-chung-cho-ngay-tet-00428"
+  },
+  "banh-cuon": {
+    "name_vi": "Bánh cuốn",
+    "variant": "Bánh cuốn bằng chảo chống dính",
+    "servings": 4,
+    "ingredients": [
+      "150 g bột gạo",
+      "65 g bột năng",
+      "150 g thịt heo xay",
+      "100 g nấm mèo đã ngâm",
+      "4 củ hành tím",
+      "2 quả dưa leo",
+      "Giá và rau thơm",
+      "Chả lụa ăn kèm",
+      "2 quả ớt",
+      "4 muỗng canh dầu ăn",
+      "Nước mắm, muối, đường, hạt nêm và nước"
+    ],
+    "steps": [
+      "Khuấy bột gạo và bột năng với nước, một chút muối và dầu. Để bột nghỉ rồi khuấy lại.",
+      "Phi hành tím, cho thịt xay và nấm mèo vào xào chín, nêm vừa ăn.",
+      "Rót bột thật mỏng vào chảo chống dính đã nóng, đậy nắp cho chín. Lật bánh ra đĩa, cho nhân rồi cuộn.",
+      "Dọn với dưa leo, giá, rau, chả lụa và nước mắm pha."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-cuon-bang-chao-chong-dinh-00610"
+  },
+  "banh-duc": {
+    "name_vi": "Bánh đúc",
+    "variant": "Bánh đúc mặn miền Nam",
+    "servings": 2,
+    "ingredients": [
+      "100 g bột gạo",
+      "15 g bột năng",
+      "200 ml nước cốt dừa",
+      "180 g thịt heo xay",
+      "1 củ cà rốt",
+      "1 củ sắn",
+      "3 củ hành tím",
+      "2 nhánh hành lá",
+      "1 quả chanh",
+      "1 quả ớt",
+      "Dầu ăn, nước, nước mắm, đường, muối, tiêu và hạt nêm"
+    ],
+    "steps": [
+      "Khuấy hai loại bột với nước cốt dừa, nước và một ít muối.",
+      "Đổ bột thành từng lớp vừa phải vào khuôn rồi hấp đến khi bánh chín.",
+      "Phi hành, xào thịt xay với cà rốt và củ sắn thái nhỏ. Nêm nhân rồi thêm hành lá.",
+      "Cắt bánh, rải nhân và chan nước mắm pha chanh, đường, nước và ớt."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-mon-banh-duc-man-mien-nam-ngon-de-thuc-hien-01902"
+  },
+  "banh-gio": {
+    "name_vi": "Bánh giò",
+    "variant": "Bánh giò Hà Nội",
+    "servings": 8,
+    "ingredients": [
+      "250 g bột bánh cuốn pha sẵn",
+      "2 muỗng canh tinh bột gạo",
+      "1,5 lít nước hoặc nước hầm xương",
+      "400 g thịt heo xay",
+      "20 g mộc nhĩ khô",
+      "Hành tím",
+      "3 muỗng canh dầu ăn",
+      "Hạt nêm, bột hành và tiêu",
+      "Lá chuối"
+    ],
+    "steps": [
+      "Ngâm mộc nhĩ rồi băm nhỏ. Phi hành tím, xào thịt cùng mộc nhĩ và gia vị.",
+      "Khuấy hai loại bột với nước, thêm dầu và quấy trên bếp đến khi bột mịn, sánh.",
+      "Làm mềm lá chuối, gấp thành phễu. Cho một lớp bột, nhân thịt rồi phủ thêm bột và gấp kín.",
+      "Hấp các gói bánh đến khi vỏ chín đều. Công thức cho khoảng 8 bánh."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-gio-ha-noi-mem-min-voi-cong-thuc-chuan-vi-23941"
+  },
+  "banh-hoi": {
+    "name_vi": "Bánh hỏi",
+    "variant": "Bánh hỏi truyền thống",
+    "servings": 5,
+    "ingredients": [
+      "700 g gạo tẻ",
+      "80 g bột khoai tây",
+      "4 muỗng canh dầu ăn",
+      "Một ít muối",
+      "Nước"
+    ],
+    "steps": [
+      "Ngâm gạo, xay với nước và lọc lấy phần bột.",
+      "Hấp sơ một phần bột cho dẻo, trộn lại với phần bột gạo còn lại rồi hấp sơ lần nữa.",
+      "Nhào bột với bột khoai tây, để nghỉ rồi luộc sơ khối bột trong nước có chút dầu. Nhào lại khi bột bớt nóng.",
+      "Ép bột qua khuôn thành sợi mảnh, gom từng phần lên xửng và hấp chín."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-hoi-truyen-thong-thom-ngon-don-gian-de-lam-02367"
+  },
+  "banh-khot": {
+    "name_vi": "Bánh khọt",
+    "variant": "Bánh khọt Vũng Tàu",
+    "servings": 4,
+    "ingredients": [
+      "200 g bột bánh khọt",
+      "400 ml nước cốt dừa",
+      "300 g tôm thẻ",
+      "300 g mực",
+      "50 g hành lá",
+      "Rau thơm",
+      "2 muỗng canh nước mắm",
+      "2 muỗng canh nước lọc",
+      "4 muỗng cà phê đường",
+      "2 muỗng cà phê nước cốt chanh",
+      "Tỏi băm, ớt băm và dầu ăn"
+    ],
+    "steps": [
+      "Sơ chế tôm mực, cắt vừa khuôn. Khuấy bột với nước cốt dừa và hành lá.",
+      "Pha nước mắm với nước, đường, chanh, tỏi và ớt.",
+      "Làm nóng khuôn có phết dầu. Rót bột, đặt tôm mực lên và đậy nắp cho nhân chín.",
+      "Mở nắp cho đáy bánh giòn rồi dọn cùng rau và nước mắm."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-khot-vung-tau-thom-ngon-beo-ngay-hap-dan-don-07441"
+  },
+  "banh-mi": {
+    "name_vi": "Bánh mì",
+    "variant": "Bánh mì xá xíu",
+    "servings": 4,
+    "ingredients": [
+      "4 ổ bánh mì",
+      "500 g thịt nạc vai",
+      "15 g sốt ướp xá xíu",
+      "10 g tỏi băm",
+      "10 g hành tím băm",
+      "Khoảng 8 g bột năng",
+      "Củ cải trắng, cà rốt, dưa leo và ngò rí",
+      "Giấm, đường, nước tương, ngũ vị hương, mật ong và dầu ăn"
+    ],
+    "steps": [
+      "Ướp thịt với sốt xá xíu, hành tỏi và gia vị.",
+      "Thái củ cải và cà rốt, ngâm với giấm đường. Cắt dưa leo, rửa ngò rồi để ráo.",
+      "Áp chảo thịt, thêm nước và rim cho thịt chín mềm. Lấy phần sốt áo thịt, làm sánh nhẹ bằng bột năng hòa nước.",
+      "Xẻ bánh mì, cho xá xíu thái lát, dưa leo, đồ chua và ngò, rồi rưới sốt."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-mi-xa-xiu-an-mot-lan-la-ghien-bang-chao-sau-23027"
+  },
+  "banh-mi-chao": {
+    "name_vi": "Bánh mì chảo",
+    "variant": "Bánh mì chảo thập cẩm",
+    "servings": 2,
+    "ingredients": [
+      "2 ổ bánh mì",
+      "200 g thịt vai heo",
+      "2 cây xúc xích",
+      "5 quả cà chua",
+      "1 quả trứng gà",
+      "100 g phô mai",
+      "100 g giá đỗ",
+      "100 g ngô ngọt",
+      "Nửa củ hành tây",
+      "Hành tím, tỏi và rau mùi",
+      "3 muỗng canh sốt xá xíu",
+      "Dầu ăn, đường, hạt nêm và tiêu"
+    ],
+    "steps": [
+      "Ướp thịt với sốt xá xíu, nấu chín và thái miếng vừa ăn.",
+      "Phi hành tỏi, cho cà chua vào nấu mềm rồi nêm sốt.",
+      "Cho sốt vào chảo, thêm thịt, xúc xích, hành tây, giá và ngô. Đập trứng vào và đun nhỏ lửa cho chín.",
+      "Rắc phô mai và rau mùi, dùng chảo nóng với bánh mì."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-mi-chao-don-gian-thom-ngon-nhanh-chong-01800"
+  },
+  "banh-tet": {
+    "name_vi": "Bánh tét",
+    "variant": "Bánh tét nhân chuối",
+    "servings": 10,
+    "ingredients": [
+      "2 kg nếp sáp",
+      "33 quả chuối xiêm",
+      "1,8 lít nước cốt dừa",
+      "300 ml nước cốt lá dứa",
+      "400 g đường chảy",
+      "100 g đường cát",
+      "1,5 muỗng cà phê muối",
+      "Lá chuối và dây buộc"
+    ],
+    "steps": [
+      "Bóc chuối và ướp với phần đường dành cho nhân. Vo nếp và trộn với nước cốt dừa, lá dứa, muối và phần đường còn lại.",
+      "Xào nếp đến khi nước rút bớt. Làm mềm lá chuối để dễ cuộn.",
+      "Trải nếp trên lá, đặt chuối ở giữa rồi cuộn thành đòn. Gấp kín hai đầu và buộc dây.",
+      "Luộc bánh ngập nước đến khi nếp chín dẻo, châm nước nóng khi cần. Để ráo trước khi cắt. Công thức cho khoảng 10 đòn."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-goi-banh-tet-bang-la-chuoi-truyen-thong-banh-tron-deu-23697"
+  },
+  "banh-trang-nuong": {
+    "name_vi": "Bánh tráng nướng",
+    "variant": "Bánh tráng nướng bằng nồi chiên không dầu",
+    "servings": 2,
+    "ingredients": [
+      "1 bánh tráng",
+      "30 g thịt heo băm",
+      "1 quả trứng",
+      "1 cây xúc xích",
+      "4 nhánh hành lá",
+      "1 muỗng canh hành tím băm",
+      "1 muỗng canh dầu ăn",
+      "Nửa muỗng canh bơ lạt",
+      "Khô bò, tương ớt và mayonnaise tùy thích"
+    ],
+    "steps": [
+      "Phi hành tím rồi xào thịt băm chín. Thái xúc xích và hành lá.",
+      "Phết bơ lên bánh tráng, dàn trứng đánh tan, thịt, xúc xích, hành và khô bò.",
+      "Cho vào nồi chiên không dầu khoảng 150 °C, kiểm tra sau 5 phút và nướng tiếp nếu trứng chưa chín hoặc bánh chưa giòn.",
+      "Thêm tương ớt và mayonnaise, chia bánh và dùng khi còn nóng."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-trang-nuong-bang-noi-chien-khong-dau-gion-thom-14934"
+  },
+  "banh-xeo": {
+    "name_vi": "Bánh xèo",
+    "variant": "Bánh xèo miền Nam",
+    "servings": 4,
+    "ingredients": [
+      "200 g bột gạo",
+      "50 g bột năng",
+      "400 ml nước dừa tươi hoặc nước lọc",
+      "Nửa muỗng cà phê bột nghệ",
+      "200 g tôm",
+      "100 g ba chỉ",
+      "100 g giá",
+      "2 củ hành tím",
+      "Hành lá và rau ăn kèm",
+      "Dầu ăn, nước mắm, đường, tỏi, ớt, chanh và muối"
+    ],
+    "steps": [
+      "Pha bột gạo, bột năng và nghệ với nước dừa, cho hành lá vào rồi để bột nghỉ.",
+      "Sơ chế tôm và thịt. Pha nước mắm với chanh, đường, nước, tỏi và ớt.",
+      "Xào một ít tôm thịt trong chảo nóng, tráng một vá bột mỏng rồi bỏ giá. Đậy cho nhân chín.",
+      "Mở nắp cho vỏ giòn rồi gập bánh. Lặp lại với phần bột còn lại và ăn cùng rau."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-banh-xeo-mien-nam-bang-chao-chong-dinh-ngon-gion-22298"
+  },
+  "bo-la-lot": {
+    "name_vi": "Bò lá lốt",
+    "variant": "Bò nướng lá lốt",
+    "servings": 4,
+    "ingredients": [
+      "400 g thịt bò",
+      "100 g lá lốt",
+      "3 cây sả",
+      "4 tép tỏi",
+      "2 củ hành tím",
+      "2 trái ớt",
+      "100 g đậu phộng",
+      "2 muỗng canh dầu ăn",
+      "Hạt nêm và tiêu"
+    ],
+    "steps": [
+      "Băm thịt bò, sả, hành, tỏi, ớt rồi trộn với hạt nêm và tiêu.",
+      "Chia thịt thành phần nhỏ, cuốn từng phần trong lá lốt và phết dầu mỏng.",
+      "Nướng và trở đều để thịt chín ở giữa.",
+      "Rang đậu phộng, giã thô rồi rắc lên món khi dọn."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-bo-la-lot-ngon-bang-bep-nuong-dien-00640"
+  },
+  "bun-bo-hue": {
+    "name_vi": "Bún bò Huế",
+    "variant": "Bún bò Huế",
+    "servings": 4,
+    "ingredients": [
+      "1 kg chân giò heo",
+      "500 g nạm bò",
+      "200 g bún sợi lớn",
+      "7 cây sả",
+      "2 củ hành tây",
+      "1 củ tỏi",
+      "1 củ gừng",
+      "2 muỗng canh mắm ruốc",
+      "3 muỗng canh dầu điều",
+      "Chả cua nếu thích",
+      "Hành lá, mùi tàu, húng quế, giá, hoa chuối, chanh và gia vị"
+    ],
+    "steps": [
+      "Chần chân giò và nạm. Hầm với sả, hành tây và gừng, vớt bọt trong lúc nấu.",
+      "Hoà mắm ruốc với nước, lọc cặn rồi thêm vào nồi. Phi sả tỏi với dầu điều để làm thơm nước dùng.",
+      "Vớt nạm khi mềm, thái lát. Đun chả cua nếu dùng, nêm lại nước dùng.",
+      "Trụng bún, xếp nạm, chân giò và chả vào tô, chan nước nóng cùng rau và chanh."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-bun-bo-hue-dam-da-dung-vi-cho-bua-sang-ngay-tet-00541"
+  },
+  "bun-dau-mam-tom": {
+    "name_vi": "Bún đậu mắm tôm",
+    "variant": "Bún đậu mắm tôm mẹt",
+    "servings": 6,
+    "ingredients": [
+      "Bún lá cho 6 phần",
+      "1 kg đậu hũ",
+      "500 g thịt chân giò hoặc ba chỉ",
+      "Lòng heo, gan hoặc dạ dày tùy chọn",
+      "3 quả dưa leo",
+      "Rau kinh giới, tía tô và rau thơm",
+      "Mắm tôm",
+      "2 quả chanh",
+      "2 trái ớt",
+      "Hành tím, gừng, dầu ăn, đường và muối"
+    ],
+    "steps": [
+      "Luộc thịt cùng gừng và hành tím rồi thái lát. Nếu dùng nội tạng, sơ chế và luộc chín riêng trước khi thái.",
+      "Cắt đậu hũ thành miếng rồi chiên vàng. Cắt bún lá, chuẩn bị dưa leo và rau.",
+      "Pha mắm tôm với chanh, đường và ớt, thêm chút dầu nóng theo khẩu vị.",
+      "Bày bún, đậu, thịt và rau ra mẹt, để chén mắm tôm riêng."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-bun-dau-mam-tom-ngon-ngat-ngay-an-mot-lan-la-ghien-01020"
+  },
+  "bun-mam": {
+    "name_vi": "Bún mắm",
+    "variant": "Bún mắm miền Tây",
+    "servings": 4,
+    "ingredients": [
+      "500 g bún tươi",
+      "300 g mắm cá sặc hoặc mắm cá linh",
+      "1 con cá diêu hồng",
+      "400 g tôm",
+      "300 g mực",
+      "200 g chả cá thác lác",
+      "200 g heo quay",
+      "2 quả cà tím",
+      "Nửa quả dứa",
+      "Sả, hành tím, ớt, hẹ và hành lá",
+      "Rau ăn kèm, dầu ăn và gia vị"
+    ],
+    "steps": [
+      "Đun mắm cá trong nước rồi lọc bỏ xương và cặn.",
+      "Phi sả và hành tím, thêm dứa, cà tím và phần nước mắm cá đã lọc để nấu nước dùng.",
+      "Nấu cá, tôm, mực và chả cá cho chín. Nêm lại nước dùng tùy độ mặn của mắm.",
+      "Chia bún vào tô, thêm hải sản, chả cá, heo quay và rau rồi chan nước dùng."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-bun-mam-thom-ngon-kho-cuong-khong-khac-gi-ngoai-hang-00988"
+  },
+  "bun-rieu": {
+    "name_vi": "Bún riêu",
+    "variant": "Bún riêu cua đồng",
+    "servings": 4,
+    "ingredients": [
+      "1 kg cua đồng xay",
+      "400 g bún tươi",
+      "100 g giò sống",
+      "2 lòng đỏ trứng",
+      "50 g tôm khô",
+      "30 g mực khô",
+      "150 g đậu hũ",
+      "500 g cà chua",
+      "Hành tím, hành lá và rau ăn kèm",
+      "20 g mắm tôm",
+      "20 ml nước mắm",
+      "Dầu điều, dầu ăn và gia vị"
+    ],
+    "steps": [
+      "Hoà cua xay với nước, lọc kỹ phần xác rồi đun để riêu nổi. Vớt riêu ra.",
+      "Trộn riêu với giò sống và lòng đỏ, hấp cho phần chả riêu chín.",
+      "Dùng phần nước cua nấu với tôm mực khô. Xào cà chua với hành và dầu điều rồi cho vào nồi cùng đậu hũ chiên.",
+      "Nêm nước mắm và mắm tôm, chia bún ra tô, thêm chả riêu, hành và rau."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-bun-rieu-cua-dong-ngon-tuyet-de-lam-tai-nha-00980"
+  },
+  "bun-thit-nuong": {
+    "name_vi": "Bún thịt nướng",
+    "variant": "Bún thịt nướng bằng nồi chiên không dầu",
+    "servings": 5,
+    "ingredients": [
+      "1 kg bún tươi hoặc bún gạo lứt",
+      "800 g thịt heo",
+      "200 g đậu phộng rang",
+      "100 g rau sống",
+      "Hành lá, tỏi và hành tím",
+      "2 muỗng canh nước mắm",
+      "1 muỗng cà phê dầu hào",
+      "Nửa muỗng cà phê dầu điều",
+      "Một ít ngũ vị hương",
+      "Nước lọc, nước cốt chanh, tương ớt và đường"
+    ],
+    "steps": [
+      "Thái thịt vừa ăn và ướp với hành tỏi, dầu hào, dầu điều cùng ngũ vị hương và gia vị.",
+      "Nướng thịt trong nồi chiên không dầu, trở mặt để chín đều.",
+      "Pha nước mắm chan với nước lọc, chanh, đường và tương ớt.",
+      "Cho bún, thịt, rau và hành vào tô, rắc đậu phộng rồi chan nước mắm."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-bun-thit-nuong-bang-noi-chien-khong-dau-cuc-de-dang-17516"
+  },
+  "ca-kho-to": {
+    "name_vi": "Cá kho tộ",
+    "variant": "Cá lóc kho tộ",
+    "servings": 2,
+    "ingredients": [
+      "1 con cá lóc khoảng 500 g",
+      "50 g thịt heo xay",
+      "Nước của 1 trái dừa",
+      "Hành lá, hành phi, tỏi và ớt",
+      "2 muỗng canh nước mắm",
+      "1 muỗng canh nước màu",
+      "Dầu ăn, hạt nêm và tiêu"
+    ],
+    "steps": [
+      "Cắt cá thành khúc và ướp với đầu hành, nước mắm, nước màu, hạt nêm và tiêu.",
+      "Phi thơm tỏi và hành, xào thịt xay rồi đặt cá vào nồi cùng nước ướp và nước dừa.",
+      "Kho lửa nhỏ cho cá chín và nước sánh. Thêm hành lá hoặc ớt khi dọn."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-mon-ca-loc-kho-to-de-nhat-ngon-nhat-00816"
+  },
+  "canh-chua": {
+    "name_vi": "Canh chua",
+    "variant": "Canh chua cá bông lau",
+    "servings": 4,
+    "ingredients": [
+      "2 lát cá bông lau",
+      "1 cây dọc mùng",
+      "1/4 quả dứa",
+      "2 quả cà chua",
+      "4 quả đậu bắp",
+      "30 g giá",
+      "50 g me chua",
+      "3 nhánh hành lá",
+      "Ngò gai hoặc rau ngổ",
+      "Tỏi băm, ớt và dầu ăn",
+      "1 muỗng canh nước mắm",
+      "Nước, muối và đường"
+    ],
+    "steps": [
+      "Dầm me với nước nóng và lọc lấy phần nước chua. Sơ chế cá và các loại rau.",
+      "Phi tỏi, nấu nước với me, cà chua và dứa rồi cho cá vào nấu chín.",
+      "Thêm dọc mùng và đậu bắp, cho giá vào sau cùng. Nêm nước mắm, muối và đường.",
+      "Tắt bếp, rắc hành cùng ngò gai hoặc rau ngổ."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-canh-chua-ca-bong-lau-thom-ngon-chuan-vi-mien-nam-07976"
+  },
+  "cao-lau": {
+    "name_vi": "Cao lầu",
+    "variant": "Cao lầu Hội An",
+    "servings": 4,
+    "ingredients": [
+      "500 g thịt heo",
+      "500 g xương ống heo",
+      "200 g bột mì",
+      "200 g bột gạo",
+      "140 g bột năng",
+      "6 tép tỏi",
+      "3 muỗng canh nước tương",
+      "1 muỗng cà phê ngũ vị hương",
+      "1 củ hành tây",
+      "Rau thơm, giá, nước và gia vị"
+    ],
+    "steps": [
+      "Trộn ba loại bột với nước, nhào rồi cán và cắt sợi. Hấp sợi cho chín.",
+      "Chần xương và hầm với hành tây để lấy nước dùng.",
+      "Ướp thịt với tỏi, nước tương và ngũ vị hương. Áp chảo rồi rim thịt bằng một phần nước dùng, thái lát.",
+      "Xếp sợi cùng giá, rau và thịt vào tô. Chan vừa đủ nước dùng pha với sốt rim."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-cao-lau-dac-san-hoi-an-thom-ngon-chuan-vi-don-gian-05509"
+  },
+  "chao-long": {
+    "name_vi": "Cháo lòng",
+    "variant": "Cháo lòng miền Tây",
+    "servings": 4,
+    "ingredients": [
+      "1 chén gạo tẻ",
+      "1/3 chén gạo nếp",
+      "200 g xương heo",
+      "100 g lòng heo",
+      "100 g gan heo",
+      "2 quả tim heo",
+      "5 nhánh sả",
+      "50 g gừng",
+      "50 g hành lá",
+      "3 muỗng canh dầu ăn",
+      "Rượu trắng, nước, nước mắm và gia vị"
+    ],
+    "steps": [
+      "Sơ chế xương và nội tạng riêng. Hầm xương lấy nước dùng, nấu lòng, gan và tim chín kỹ rồi thái miếng.",
+      "Vo gạo tẻ và nếp, thêm vào nước hầm rồi nấu đến khi hạt bung mềm. Khuấy đáy nồi khi cháo đặc.",
+      "Nêm cháo, thêm nội tạng đã nấu chín rồi đun nóng lại. Rắc hành lá và tiêu lúc dọn."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-chao-long-mien-tay-don-gian-thom-ngon-kho-cuong-cho-13397"
+  },
+  "com-tam": {
+    "name_vi": "Cơm tấm",
+    "variant": "Cơm tấm sườn",
+    "servings": 8,
+    "ingredients": [
+      "2 kg sườn heo",
+      "Gạo tấm đủ 8 phần",
+      "2 cây sả",
+      "Tỏi, ớt, hành tím và hành lá",
+      "7 muỗng canh nước tương",
+      "6 muỗng canh sữa tươi",
+      "3 muỗng canh nước mắm",
+      "2 muỗng canh mật ong",
+      "1 muỗng cà phê ngũ vị hương",
+      "Chanh, giấm, dầu ăn, đường và muối",
+      "Đồ chua, dưa leo và cà chua"
+    ],
+    "steps": [
+      "Băm sả, tỏi và hành tím. Trộn một phần với nước tương, sữa, mật ong và ngũ vị hương rồi ướp sườn.",
+      "Nướng sườn đến khi chín đều, trở mặt và phết nước ướp trong lúc nướng.",
+      "Nấu gạo tấm và làm mỡ hành. Pha nước mắm ăn kèm với nước, đường, chanh, tỏi và ớt.",
+      "Bày cơm, sườn, mỡ hành, đồ chua, dưa leo và cà chua."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/2-cach-lam-com-tam-suon-mem-ngon-dam-da-chuan-vi-ngoai-hang-12278"
+  },
+  "goi-cuon": {
+    "name_vi": "Gỏi cuốn",
+    "variant": "Gỏi cuốn tôm thịt",
+    "servings": 4,
+    "ingredients": [
+      "300 g thịt heo",
+      "300 g tôm",
+      "200 g bún tươi",
+      "300 g bánh tráng mỏng",
+      "10 nhánh hẹ",
+      "Rau sống ăn kèm",
+      "1 củ tỏi",
+      "2 trái ớt",
+      "3 muỗng canh nước cốt chanh",
+      "5 muỗng canh nước mắm",
+      "2 muỗng canh đường",
+      "2 muỗng canh nước lọc pha nước chấm",
+      "Một ít muối"
+    ],
+    "steps": [
+      "Luộc chín thịt, để nguội rồi thái lát mỏng. Nấu chín tôm riêng, bóc vỏ và chẻ dọc.",
+      "Rửa rau và hẹ, để ráo. Băm tỏi ớt, chia bún và nhân để dễ cuốn.",
+      "Làm ẩm từng miếng bánh tráng, xếp rau, bún, thịt, tôm và hẹ rồi gấp mép và cuộn chặt.",
+      "Hòa đường vào nước lọc, thêm chanh và nước mắm, sau đó trộn tỏi ớt băm."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/mach-ban-cach-lam-goi-cuon-tom-thit-thom-ngon-cho-ngay-tet-00439"
+  },
+  "hu-tieu": {
+    "name_vi": "Hủ tiếu",
+    "variant": "Hủ tiếu Nam Vang",
+    "servings": 2,
+    "ingredients": [
+      "800 g giò heo",
+      "200 g thịt nạc dăm",
+      "300 g tôm",
+      "15 quả trứng cút",
+      "1 bó hủ tiếu khô",
+      "3 nhánh hành lá",
+      "2 củ hành tím",
+      "1,5 muỗng canh dầu ăn",
+      "Giá, hẹ và rau ăn kèm",
+      "Nước, muối, đường, hạt nêm và tiêu"
+    ],
+    "steps": [
+      "Chần giò rồi hầm lấy nước dùng. Luộc trứng cút và bóc vỏ.",
+      "Băm thịt nạc, phi hành và xào thịt tới khi chín. Sơ chế tôm rồi nấu chín trong nước dùng.",
+      "Nêm nồi nước dùng. Trụng hủ tiếu riêng rồi cho vào tô.",
+      "Xếp tôm, giò, thịt xào và trứng cút, chan nước dùng và dọn với giá hẹ."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-mon-hu-tieu-nam-vang-ngon-dung-dieu-nhu-ngoai-hang-00979"
+  },
+  "mi-quang": {
+    "name_vi": "Mì Quảng",
+    "variant": "Mì Quảng tôm thịt",
+    "servings": 10,
+    "ingredients": [
+      "400 g sợi mì Quảng",
+      "500 g xương đuôi heo",
+      "500 g tôm",
+      "500 g ba chỉ",
+      "20 trứng cút luộc",
+      "100 g đậu phộng",
+      "1 củ hành tây",
+      "Nửa củ cải trắng",
+      "Củ nén, hành tím, nghệ, hành lá và ngò gai",
+      "Dầu đậu phộng, dầu điều, nước mắm và gia vị",
+      "Bánh đa nướng và rau ăn kèm"
+    ],
+    "steps": [
+      "Hầm xương với củ cải và hành tây lấy nước dùng. Giã nén và nghệ, chia để ướp tôm và thịt.",
+      "Phi nén, xào ba chỉ rồi cho tôm vào. Thêm nước hầm vừa đủ để nấu phần nước nhân đậm vị.",
+      "Nấu đến khi tôm thịt chín, cho trứng cút vào và nêm lại.",
+      "Cho mì và rau vào tô, thêm nhân rồi chan ít nước. Rắc hành, ngò, đậu phộng và dọn bánh đa kèm."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-mi-quang-tom-thit-thom-ngon-ai-cung-me-chuan-vi-don-06737"
+  },
+  "nem-chua": {
+    "name_vi": "Nem chua",
+    "variant": "Nem chua Thanh Hóa (dùng nem làm sẵn)",
+    "servings": 4,
+    "ingredients": [
+      "8 chiếc nem chua Thanh Hóa đã chế biến sẵn",
+      "Lá ổi rửa sạch nếu thích",
+      "Tỏi thái lát và ớt tùy khẩu vị"
+    ],
+    "steps": [
+      "Chọn nem đóng gói sẵn có hướng dẫn bảo quản và kiểm tra hạn sử dụng trên nhãn.",
+      "Giữ nem theo hướng dẫn trên bao bì đến khi dùng.",
+      "Bóc từng chiếc, bày ra đĩa cùng lá ổi, tỏi và ớt. Bản này hướng dẫn cách dọn món từ nem làm sẵn."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-lam-nem-chua-thanh-hoa-khong-can-la-chuoi-ngon-dam-duoi-12613"
+  },
+  "pho": {
+    "name_vi": "Phở",
+    "variant": "Phở bò dùng gói gia vị",
+    "servings": 4,
+    "ingredients": [
+      "1 gói bánh phở",
+      "500 g thịt bò",
+      "100 g xương heo",
+      "1 gói gia vị phở bò",
+      "1 củ hành tây",
+      "4 củ hành tím",
+      "1 củ gừng",
+      "1,5 lít nước dùng để hầm",
+      "2 muỗng canh đường phèn",
+      "Rau và hành lá ăn kèm",
+      "Muối, hạt nêm và bột ngọt tùy khẩu vị"
+    ],
+    "steps": [
+      "Chần thịt bò và xương heo trong nước sôi với một phần hành tím, rồi vớt ra.",
+      "Nướng hành tây, phần hành tím còn lại và gừng cho thơm. Rang gói gia vị phở rồi cho vào túi lọc.",
+      "Hầm thịt và xương với nước, hớt bọt. Cho hành gừng nướng và túi gia vị vào, thêm đường phèn rồi nêm vừa ăn.",
+      "Trụng bánh phở, thái lát thịt bò đã nấu chín, xếp vào tô. Chan nước dùng nóng rồi thêm rau và hành lá."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/huong-dan-chi-tiet-cach-nau-pho-bo-thom-ngon-bo-duong-00983"
+  },
+  "xoi-xeo": {
+    "name_vi": "Xôi xéo",
+    "variant": "Xôi xéo gạo nếp",
+    "servings": 3,
+    "ingredients": [
+      "500 g gạo nếp",
+      "200 g đậu xanh cà vỏ",
+      "10 g bột nghệ",
+      "100 g hành tím",
+      "50 g mỡ heo",
+      "Một ít muối",
+      "Nước"
+    ],
+    "steps": [
+      "Vo nếp, ngâm cùng nghệ rồi để ráo. Ngâm đậu xanh riêng.",
+      "Nấu nếp trong nồi cơm điện. Hấp đậu đến mềm rồi nghiền và nắm thành khối.",
+      "Thái hành tím, phi với mỡ đến vàng rồi vớt ra cho giòn.",
+      "Xới xôi, lát đậu lên trên, rắc hành phi và rưới một ít mỡ hành."
+    ],
+    "source": "Vào Bếp — Điện Máy Xanh",
+    "source_url": "https://www.dienmayxanh.com/vao-bep/cach-nau-xoi-xeo-bang-noi-com-dien-cuc-don-gian-ngon-nhu-01211"
+  }
+}

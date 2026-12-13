@@ -1,0 +1,31 @@
+name: vnfood_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.2
+  tflite_flutter: ^0.12.1
+  image: ^4.13.1
+  image_picker: ^1.2.4
+  crypto: ^3.0.8
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/vnfood_logo.png
+    - assets/data/recipes.json
+    - assets/data/labels.json
+    - assets/models/vnfood_resnet18.tflite

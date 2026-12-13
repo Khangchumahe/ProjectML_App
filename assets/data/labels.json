@@ -1,0 +1,167 @@
+{
+  "dataset_id": "jeandeanny/vn-food-combined-2026",
+  "revision": "695cc11845502d8af099f3e9a236d379e1a6eb48",
+  "min_total_images": 450,
+  "labels": [
+    {
+      "class_id": 0,
+      "source_label_id": 2,
+      "dish_code": "banh-beo"
+    },
+    {
+      "class_id": 1,
+      "source_label_id": 4,
+      "dish_code": "banh-bot-loc"
+    },
+    {
+      "class_id": 2,
+      "source_label_id": 5,
+      "dish_code": "banh-can"
+    },
+    {
+      "class_id": 3,
+      "source_label_id": 6,
+      "dish_code": "banh-canh"
+    },
+    {
+      "class_id": 4,
+      "source_label_id": 7,
+      "dish_code": "banh-chung"
+    },
+    {
+      "class_id": 5,
+      "source_label_id": 9,
+      "dish_code": "banh-cuon"
+    },
+    {
+      "class_id": 6,
+      "source_label_id": 12,
+      "dish_code": "banh-duc"
+    },
+    {
+      "class_id": 7,
+      "source_label_id": 15,
+      "dish_code": "banh-gio"
+    },
+    {
+      "class_id": 8,
+      "source_label_id": 16,
+      "dish_code": "banh-hoi"
+    },
+    {
+      "class_id": 9,
+      "source_label_id": 17,
+      "dish_code": "banh-khot"
+    },
+    {
+      "class_id": 10,
+      "source_label_id": 19,
+      "dish_code": "banh-mi"
+    },
+    {
+      "class_id": 11,
+      "source_label_id": 20,
+      "dish_code": "banh-mi-chao"
+    },
+    {
+      "class_id": 12,
+      "source_label_id": 23,
+      "dish_code": "banh-tet"
+    },
+    {
+      "class_id": 13,
+      "source_label_id": 26,
+      "dish_code": "banh-trang-nuong"
+    },
+    {
+      "class_id": 14,
+      "source_label_id": 30,
+      "dish_code": "banh-xeo"
+    },
+    {
+      "class_id": 15,
+      "source_label_id": 32,
+      "dish_code": "bo-la-lot"
+    },
+    {
+      "class_id": 16,
+      "source_label_id": 36,
+      "dish_code": "bun-bo-hue"
+    },
+    {
+      "class_id": 17,
+      "source_label_id": 39,
+      "dish_code": "bun-dau-mam-tom"
+    },
+    {
+      "class_id": 18,
+      "source_label_id": 40,
+      "dish_code": "bun-mam"
+    },
+    {
+      "class_id": 19,
+      "source_label_id": 41,
+      "dish_code": "bun-rieu"
+    },
+    {
+      "class_id": 20,
+      "source_label_id": 42,
+      "dish_code": "bun-thit-nuong"
+    },
+    {
+      "class_id": 21,
+      "source_label_id": 43,
+      "dish_code": "ca-kho-to"
+    },
+    {
+      "class_id": 22,
+      "source_label_id": 49,
+      "dish_code": "canh-chua"
+    },
+    {
+      "class_id": 23,
+      "source_label_id": 53,
+      "dish_code": "cao-lau"
+    },
+    {
+      "class_id": 24,
+      "source_label_id": 57,
+      "dish_code": "chao-long"
+    },
+    {
+      "class_id": 25,
+      "source_label_id": 64,
+      "dish_code": "com-tam"
+    },
+    {
+      "class_id": 26,
+      "source_label_id": 70,
+      "dish_code": "goi-cuon"
+    },
+    {
+      "class_id": 27,
+      "source_label_id": 71,
+      "dish_code": "hu-tieu"
+    },
+    {
+      "class_id": 28,
+      "source_label_id": 80,
+      "dish_code": "mi-quang"
+    },
+    {
+      "class_id": 29,
+      "source_label_id": 84,
+      "dish_code": "nem-chua"
+    },
+    {
+      "class_id": 30,
+      "source_label_id": 90,
+      "dish_code": "pho"
+    },
+    {
+      "class_id": 31,
+      "source_label_id": 102,
+      "dish_code": "xoi-xeo"
+    }
+  ]
+}
